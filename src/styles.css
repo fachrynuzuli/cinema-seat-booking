@@ -35,30 +35,30 @@
 
 :root,
 .dark {
-  color-scheme: dark;
+  color-scheme: light;
   --radius: 0.8rem;
-  --background: oklch(0.135 0.014 255);
-  --foreground: oklch(0.955 0.012 90);
-  --card: oklch(0.177 0.016 255);
-  --card-foreground: oklch(0.955 0.012 90);
-  --popover: oklch(0.19 0.016 255);
-  --popover-foreground: oklch(0.955 0.012 90);
-  --primary: oklch(0.83 0.14 82);
-  --primary-foreground: oklch(0.16 0.018 255);
-  --secondary: oklch(0.22 0.018 255);
-  --secondary-foreground: oklch(0.93 0.012 90);
-  --muted: oklch(0.23 0.016 255);
-  --muted-foreground: oklch(0.7 0.018 255);
-  --accent: oklch(0.74 0.15 44);
-  --accent-foreground: oklch(0.15 0.015 255);
-  --destructive: oklch(0.67 0.2 26);
-  --border: oklch(0.29 0.014 255);
-  --input: oklch(0.24 0.014 255);
-  --ring: oklch(0.75 0.13 78);
-  --cinema-surface: oklch(0.18 0.015 255);
-  --cinema-hot: oklch(0.76 0.145 49);
-  --cinema-glow: oklch(0.43 0.1 48 / 25%);
-  --cinema-line: oklch(0.31 0.015 255);
+  --background: oklch(0.985 0.006 85);
+  --foreground: oklch(0.22 0.02 255);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.02 255);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.02 255);
+  --primary: oklch(0.56 0.17 45);
+  --primary-foreground: oklch(0.99 0.005 85);
+  --secondary: oklch(0.955 0.01 85);
+  --secondary-foreground: oklch(0.25 0.02 255);
+  --muted: oklch(0.95 0.008 85);
+  --muted-foreground: oklch(0.46 0.02 255);
+  --accent: oklch(0.6 0.17 40);
+  --accent-foreground: oklch(0.99 0.005 85);
+  --destructive: oklch(0.55 0.2 26);
+  --border: oklch(0.89 0.01 85);
+  --input: oklch(0.92 0.008 85);
+  --ring: oklch(0.6 0.15 50);
+  --cinema-surface: oklch(0.965 0.008 85);
+  --cinema-hot: oklch(0.6 0.17 40);
+  --cinema-glow: oklch(0.7 0.1 50 / 25%);
+  --cinema-line: oklch(0.88 0.01 85);
 }
 
 @layer base {
@@ -392,13 +392,14 @@
 }
 
 .hero-poster-caption span {
-  color: var(--primary);
+  color: oklch(0.82 0.14 70);
   font-size: 8px;
   font-weight: 750;
   letter-spacing: 0.19em;
 }
 
 .hero-poster-caption strong {
+  color: oklch(0.985 0.006 85);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 30px;
   font-weight: 400;
@@ -406,7 +407,7 @@
 }
 
 .hero-poster-caption small {
-  color: color-mix(in oklch, var(--foreground) 72%, transparent);
+  color: oklch(0.985 0.006 85 / 82%);
   font-size: 10px;
 }
 
@@ -628,10 +629,10 @@
   align-items: center;
   gap: 6px;
   padding: 7px 9px;
-  border: 1px solid color-mix(in oklch, var(--foreground) 28%, transparent);
+  border: 1px solid oklch(1 0 0 / 35%);
   border-radius: 999px;
-  background: color-mix(in oklch, var(--background) 54%, transparent);
-  color: var(--foreground);
+  background: oklch(0.12 0.015 255 / 62%);
+  color: oklch(0.985 0.006 85);
   font-size: 7px;
   font-weight: 740;
   letter-spacing: 0.1em;
@@ -642,7 +643,7 @@
   right: 16px;
   bottom: 16px;
   left: 16px;
-  color: var(--foreground);
+  color: oklch(0.985 0.006 85);
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(19px, 2.2vw, 26px);
   line-height: 1.05;
@@ -1120,10 +1121,10 @@
   width: min(100%, 33px);
   aspect-ratio: 1.12;
   padding: 0;
-  border: 1px solid color-mix(in oklch, var(--foreground) 27%, transparent);
+  border: 1px solid color-mix(in oklch, var(--foreground) 35%, transparent);
   border-radius: 6px 6px 4px 4px;
-  background: color-mix(in oklch, var(--foreground) 7%, transparent);
-  color: var(--muted-foreground);
+  background: var(--card);
+  color: var(--foreground);
   cursor: pointer;
   font-size: 7px;
   transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
@@ -1143,8 +1144,8 @@
 .seat.is-unavailable,
 .seat:disabled {
   border-color: transparent;
-  background: color-mix(in oklch, var(--foreground) 18%, transparent);
-  color: color-mix(in oklch, var(--foreground) 43%, transparent);
+  background: color-mix(in oklch, var(--foreground) 14%, var(--background));
+  color: color-mix(in oklch, var(--foreground) 62%, var(--background));
   cursor: not-allowed;
 }
 
